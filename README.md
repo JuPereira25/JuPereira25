@@ -1,5 +1,5 @@
 # 👩🏻‍💻 Ju Pereira
-Full Stack Developer. In my free time, illustrator as a hobby :)  
+Software Engineer. In my free time, illustrator as a hobby :)  
 
 ### 🤖 Linguagens e Tecnologias
 <img 
