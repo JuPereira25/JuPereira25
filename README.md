@@ -12,11 +12,11 @@ Software Engineer. In my free time, illustrator as a hobby :)
 />
 <img 
     align="left" 
-    alt="Scikit-Learn" 
-    title="Scikit-Learn"
+    alt="JAVA" 
+    title="JAVA"
     width="60px" 
     style="padding-right: 10px;" 
-    src="https://icon.icepanel.io/Technology/svg/scikit-learn.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
 />
 <img 
     align="left" 
